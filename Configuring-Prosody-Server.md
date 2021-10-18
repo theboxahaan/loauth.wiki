@@ -3,7 +3,7 @@
 Following are the Changes to the **Configuration file** `prosody.cfg.lua` :  <br>
 <br>
 Path : `/etc/prosody/prosody.cfg.lua`  <br>
-* Enable admins as `username@hostname` eg : `admin1@localhost`
+* Give admin privileges to your user by adding the user in the `admins = {admin1@localhost}` (syntax is user_name@localhost)
 * Set `c2s_require_encryption = false`
 * Replace `log = {}` with <br>
 ```
@@ -24,6 +24,10 @@ log = {
 
 1. `sudo /etc/init.d/prosody start` <br>
 2. `sudo telnet localhost 5582` <br>
+
+* Register a user admin1@localhost with the prosody server from the terminal.
+* Enter `user:create("admin1@localhost","your_password")`
+
 
 **For Debugging** <br>
 
