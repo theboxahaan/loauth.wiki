@@ -14,6 +14,18 @@ gcc libnativefunc.o -shared -o libnativefunc.so
 
 ```
 
+## Raspberry PI Testing
+
+1. Access the Raspberry PI via anydesk credentials.
+2. Fire the Prosody server by 
+```
+sudo /etc/init.d/prosody start
+sudo telnet localhost 5582
+
+```
+3. cd ~/Downloads/test_pres
+4. compile testxmpp1.c by `gcc-10.1 -w testxmpp1.c -o client -I/usr/include/libxml2 -lxml2`
+5. run the file by `./client pp@localhost 123`  (./client user_name@localhost password)`
 
 
 
